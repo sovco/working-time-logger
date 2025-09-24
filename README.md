@@ -13,3 +13,9 @@ File format is csv.
 
 It works even if your pc was turned off, because the start time was stored in the timelog.
 
+# Dependencies
+
+It depends on:
+
+* notify-send
+* whiptail
